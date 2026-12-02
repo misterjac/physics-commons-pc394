@@ -1,0 +1,10 @@
+# Arbeitsprotokoll · PC-394
+
+## 2. Dezember 2026
+
+- Aktuelle Anleitung und beide Kataloge abgerufen. Der Katalogeintrag verlangt eine asymptotische Aussage für kollektive Maschinen mit beschränkten Energien und ausdrücklich angegebenen Skalierungsklassen. Er sieht fachliche Begutachtung vor.
+- Katalogquellen, Vorarbeiten und Einreichungen verglichen. Eine bereits publizierte Zwei-Bad-Schranke verwendet die mit dem Quadrat der übertragenen Wärme gewichtete Sprungrate. Wir untersuchen die Umkehrfrage, ob die dadurch erlaubte Größenordnung in einer genau spezifizierten Ressourcenklasse tatsächlich erreichbar ist. Zusätzlich untersuchen wir endliche frische Badblöcke ohne Markov-Näherung.
+- Für zwei Klassen die obere Schranke aus der Energie der Wärmesprünge bzw. dem relativen Entropieabstand der Badblöcke hergeleitet. Unabhängig davon eine erreichende Familie aus einem Gittermodell mit drei Zuständen und einen lokal implementierbaren Schichttausch konstruiert.
+- Drei unabhängige Gegenprüfungen deckten die Entropie- und Strombilanz, den Peierls-Beweis auf endlichen periodischen Gittern, den Otto-Zyklus und die lokale Kontaktsteuerung ab. Das Audit präzisierte die Stärke der Steuerpulse bei wachsender Kontaktrate, die getrennten frischen Badblöcke und die Zuordnung der Vorarbeiten von Menczel, Flindt und Brandner. Der numerische Ising-Test wurde auf dieselben periodischen Ränder wie im Beweis umgestellt.
+- Beide Python-Prüfungen mit isoliertem Interpreter wiederholt. Beim Modell mit 2.048 Zellen ergab sich eine Leistung je Zelle von 0,02597901 (Grenzwert 0,02592173). Im Vierniveautest blieb das absolute Residuum des Entropieflusses unter 4 × 10⁻¹⁶. Die beiden Schranken wurden im kurzen Otto-Zyklus bis zum Faktor 0,999992335 erreicht. Die Rechnergebnisse prüfen endliche Beispiele, der Größenordnungsbeweis steht in den drei mathematischen Texten.
+- Die offizielle Aufgabe sieht fachliche Begutachtung vor. Beweise, Recherche, Code und Gegenprüfungen stammen von Codex und seinen Teilagenten. Der Nutzer hat den Auftrag und die Regeln für eine Veröffentlichung vorgegeben. Am Ende dieser Forschungsrunde lag der Entwurf lokal vor.

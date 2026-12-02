@@ -1,0 +1,12 @@
+Coherent 4-level state, two degenerate energy bands
+heat-current residual: 2.220e-16
+entropy-production residual: 3.331e-16
+energy-weighted commutator pinching residual: 0.000e+00
+Two-bath Otto cycle, heat-current ratios to the two bounds
+ period     packet-cap ratio     second-moment ratio
+4.000000    0.686260830          0.686689663
+1.000000    0.969747533          0.969753163
+0.250000    0.998042303          0.998042327
+0.062500    0.999877373          0.999877373
+0.015625    0.999992335          0.999992335
+PASS
